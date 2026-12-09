@@ -1,0 +1,13 @@
+{
+  "name": "home-status-word",
+  "version": "0.1.0",
+  "description": "Picks the one status word a home monitoring screen opens on. No data is never shown as normal.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs"
+  }
+}

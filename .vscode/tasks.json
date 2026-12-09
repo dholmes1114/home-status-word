@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Check everything (narrated)",
+      "detail": "Runs every story once and says in plain words whether it is all clear. Changes nothing.",
+      "type": "shell",
+      "command": "npm run check",
+      "group": { "kind": "test", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run the tests and keep watching",
+      "detail": "Re-runs the stories each time a file is saved. Stop it with Ctrl-C.",
+      "type": "shell",
+      "command": "node --test --watch",
+      "isBackground": true,
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}
